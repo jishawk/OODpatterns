@@ -1,0 +1,33 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>Jetty HTML Home</title>
+</head>
+
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 2rem; }
+    label { display:block; margin: 0.5rem 0; }
+    input[type="text"] { width: 24rem; padding: 0.5rem; }
+    button { padding: 0.5rem 1rem; margin-top: 1rem; }
+  </style>
+</head>
+<body>
+  <h1>Log your info</h1>
+  <form action="log" method="post">
+    <label>
+      Your name:
+      <input type="text" name="name" required />
+    </label>
+    <label>
+      Your favorite Thanksgiving food:
+      <input type="text" name="food" required />
+    </label>
+    <button type="submit">Log it</button>
+  </form>
+
+  <hr>
+  <p><a href="logs">View Application Log</a></p>
+</body>
+</html>

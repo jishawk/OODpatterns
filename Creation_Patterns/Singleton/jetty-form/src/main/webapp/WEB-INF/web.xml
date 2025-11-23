@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE web-app PUBLIC
+ "-//Sun Microsystems, Inc.//DTD Web Application 2.3//EN"
+ "http://java.sun.com/dtd/web-app_2_3.dtd" >
+
+<web-app
+    xmlns="https://jakarta.ee/xml/ns/jakartaee"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://jakarta.ee/xml/ns/jakartaee
+                        https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+    version="6.0"
+    metadata-complete="false">
+
+  <display-name>Jetty Form Logger</display-name>
+
+  <servlet>
+    <servlet-name>LoggerServlet</servlet-name>
+    <servlet-class>com.logger.LoggerServlet</servlet-class>
+  </servlet>
+
+  <servlet-mapping>
+    <servlet-name>LoggerServlet</servlet-name>
+    <url-pattern>/log</url-pattern>
+  </servlet-mapping>
+
+  <!-- New log viewer servlet -->
+  <servlet>
+    <servlet-name>LogViewServlet</servlet-name>
+    <servlet-class>com.logger.LogViewServlet</servlet-class>
+  </servlet>
+  <servlet-mapping>
+    <servlet-name>LogViewServlet</servlet-name>
+    <url-pattern>/logs</url-pattern>
+  </servlet-mapping>
+
+  <listener>
+    <listener-class>com.logger.SessionLoggerListener</listener-class>
+  </listener>
+
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+  </welcome-file-list>
+</web-app>
